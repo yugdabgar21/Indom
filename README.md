@@ -1,427 +1,968 @@
-
 <div align="center">
 
-<img src="apps/frontend/public/logo.png" alt="Indom" width="140" />
+<img src="apps/frontend/public/logo.png" alt="Indom" width="140"/>
 
-<h1>INDOM.</h1>
+# INDOM.
 
-<h3>Your CV. Their requirements. No mercy.</h3>
+### Built for applications, not conversations.
+
+### Stop back-and-forth prompting. Start applying.
 
 <p>
-  <a href="https://instagram.com/getindom">📸 Instagram</a> ✦
-  <a href="https://github.com/yugdabgar21/Indom/issues">🐛 Report Bug</a> ✦
-  <a href="https://github.com/yugdabgar21/Indom/issues">✨ Request Feature</a> ✦
-  <a href="CONTRIBUTING.md">🤝 Contribute</a>
+<a href="https://instagram.com/getindom">📸 Instagram</a> •
+<a href="https://github.com/yugdabgar21/Indom/issues">🐛 Report Bug</a> •
+<a href="https://github.com/yugdabgar21/Indom/issues">✨ Request Feature</a> •
+<a href="CONTRIBUTING.md">🤝 Contribute</a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/License-Apache_2.0-00ff87.svg" alt="License" />
-  <img src="https://img.shields.io/badge/Python-3.10+-00ff87.svg" alt="Python" />
-  <img src="https://img.shields.io/badge/Next.js-16-00ff87.svg" alt="Next.js" />
-  <img src="https://img.shields.io/badge/PRs-Welcome-00ff87.svg" alt="PRs Welcome" />
-  <img src="https://img.shields.io/badge/Cost-Zero-00ff87.svg" alt="Zero Cost" />
-  <img src="https://img.shields.io/badge/Cloud-None-00ff87.svg" alt="No Cloud" />
-  <img src="https://img.shields.io/badge/Windows-0078D4?logo=windows" alt="Windows" />
-  <img src="https://img.shields.io/badge/macOS-000000?logo=apple" alt="macOS" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux" />
+
+<img src="https://img.shields.io/badge/License-Apache_2.0-00ff87.svg"/>
+
+<img src="https://img.shields.io/badge/Python-3.10+-00ff87.svg"/>
+
+<img src="https://img.shields.io/badge/Next.js-16-00ff87.svg"/>
+
+<img src="https://img.shields.io/badge/PRs-Welcome-00ff87.svg"/>
+
+<img src="https://img.shields.io/badge/Open%20Source-Always-00ff87.svg"/>
+
+<img src="https://img.shields.io/badge/Cloud-None-00ff87.svg"/>
+
+<img src="https://img.shields.io/badge/Cost-Zero-00ff87.svg"/>
+
+<img src="https://img.shields.io/badge/Windows-0078D4?logo=windows"/>
+
+<img src="https://img.shields.io/badge/macOS-000000?logo=apple"/>
+
+<img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black"/>
+
 </p>
 
 ---
 
-> *The hiring game is rigged. ATS bots filter your CV before a human ever reads it.*
-> *Job descriptions ask for 5 years experience in a tool that's 2 years old.*
-> *Every tool that fixes this costs money.*
+### One Master CV. Unlimited Applications.
+
+Upload once.
+
+Tailor forever.
+
+Generate ATS-ready resumes in minutes.
+
+Everything happens locally.
+
+Everything is transparent.
+
+---
+
+> **The question isn't "Can AI write a resume?"**
 >
-> **We're rewriting it. Free. Forever. Local.**
-
----
+> **It's "How fast can you send the next application?"**
 
 </div>
 
-## 🎯 What is Indom?
+---
 
-**Indom** is a 100% free, open source, locally-run CV tailoring tool. It takes your master CV, cross-references it with any job description, and generates a brand new ATS-optimized LaTeX PDF — tailored, smart, and ready to get you in the room.
+# Why Indom?
 
-Unlike other tools, Indom tells you **exactly what it changed** and gives you a **5-day free learning roadmap** so you actually know what you claimed before the interview.
+Every AI model can rewrite a resume.
+
+ChatGPT can.
+
+Claude can.
+
+Gemini can.
+
+Copilot can.
+
+That isn't the problem anymore.
+
+The real problem starts **after** you open a chat.
+
+You copy your CV.
+
+Paste the job description.
+
+Ask for ATS optimization.
+
+Ask again because it forgot something.
+
+Ask again to keep your projects.
+
+Ask again to remove fake experience.
+
+Ask again for a PDF.
+
+Ask again to explain the changes.
+
+Ask again what you should learn before the interview.
+
+Repeat.
+
+For every application.
+
+**Indom turns that conversation into a workflow.**
+
+Upload your Master CV once.
+
+Paste any Job Description.
+
+Indom handles everything else.
 
 ---
 
-## ⚡ How It Works
+# Built for applications, not conversations.
 
+Most AI tools answer questions.
+
+Indom finishes a job.
+
+Instead of chatting back and forth, Indom gives you a complete application package.
+
+✅ ATS-ready resume
+
+✅ Resume match score
+
+✅ Transparent AI edits
+
+✅ Learning roadmap
+
+✅ Experience-aware tailoring
+
+✅ Professional LaTeX PDF
+
+✅ Runs locally
+
+No prompt engineering.
+
+No copy-paste loops.
+
+No guessing.
+
+Just apply.
+
+---
+
+# Why not ChatGPT?
+
+Because ChatGPT is a general-purpose assistant.
+
+Indom is purpose-built for job applications.
+
+| ChatGPT | Indom |
+|----------|--------|
+| Writes resume text | Generates ATS-ready PDF |
+| Requires prompting | Guided workflow |
+| Manual edits | Automated pipeline |
+| No resume scoring | Before & After Match Score |
+| No learning plan | 5-Day Learning Roadmap |
+| Conversation | Complete application workflow |
+| General AI | Purpose-built resume engine |
+| Usually cloud | Local-first |
+
+Prompting works.
+
+**Workflows scale.**
+
+---
+
+# Everything Between Your CV and Apply.
+
+Everything you normally do manually...
+
+Indom automates.
+
+| Feature | Why it matters |
+|----------|----------------|
+| 🎯 Experience-Aware Tailoring | Tailors your resume according to fresher, junior or experienced roles. |
+| 📊 Resume Match Analysis | Compare your resume before and after optimization. |
+| ⚠️ Transparent AI Changes | Every AI-added skill is highlighted. Nothing hidden. |
+| 📝 ATS-Ready LaTeX PDF | Clean professional output designed for ATS systems. |
+| 📚 5-Day Learning Roadmap | Learn every new technology before your interview using free resources. |
+| 🔍 Job Description Analysis | Finds missing keywords, skills and requirements. |
+| 🔒 Local First | Your resume stays on your computer. |
+| ⚙️ Browser Settings | Configure models and API keys without editing `.env`. |
+| 🤖 Multi-Provider AI | OpenRouter, Ollama, OpenAI, Gemini, Anthropic and OpenCode Zen. |
+| 🔎 Model Browser | Browse every available model directly from your provider. |
+| 🔁 Smart Fallback | Automatically switches to another model when one fails. |
+| ⚡ Live Progress | Watch every processing step in real time. |
+| 🛡 ATS Optimized | Built specifically for ATS-friendly resumes. |
+
+---
+
+# Understand the workflow.
+
+## Trust the output.
+
+Everything explained.
+
+Nothing hidden.
+
+Transparent by design.
+
+```text
+                Master CV
+                    │
+                    ▼
+        Upload once. Keep forever.
+                    │
+                    ▼
+          Paste Job Description
+                    │
+                    ▼
+          AI Requirement Analysis
+                    │
+                    ▼
+      Experience-Aware Tailoring
+                    │
+                    ▼
+         Resume Match Analysis
+                    │
+                    ▼
+        Transparent AI Changes
+                    │
+                    ▼
+      ATS-Ready LaTeX Generation
+                    │
+                    ▼
+      5-Day Learning Roadmap
+                    │
+                    ▼
+            Ready to Apply 🚀
 ```
-📄 Your Master CV  +  📋 Job Description
-              ↓
-         🤖 AI Analysis
-              ↓
-     🎭 Smart Faking Engine
-     (calibrated to job level)
-              ↓
-     📝 LaTeX CV Generated
-              ↓
-  ⚠️  Faking Warnings + Match Score
-              ↓
-  📚 5-Day Free Learning Roadmap
-              ↓
-        🚀 Get In The Room
-```
-
-> **Projects are NEVER modified.** Only skills, keywords, and objective are tailored.
-> **Every faked item is flagged in red.** No surprises at the interview.
 
 ---
 
-## ✨ Features
+## What Indom changes
 
-| Feature | Description |
-|---------|-------------|
-| 🎭 Smart Faking | Adds only what the JD asks, calibrated to experience level |
-| 📊 Match Score | Before vs after score so you see the real difference |
-| ⚠️ Faking Warnings | Every added skill shown clearly — full transparency |
-| 📝 LaTeX PDF | Cleanest, most ATS-compatible output format |
-| 📚 Learning Roadmap | 5-day plan with free YouTube and course links via SearXNG |
-| 🔒 Fully Local | CV never leaves your machine. Zero cloud. Zero tracking. |
-| ⚙️ Settings UI | Configure API key and model from browser — no .env editing |
-| 🔄 Multi-Model | OpenRouter, Ollama, OpenAI, Gemini, Anthropic, OpenCode Zen — your choice |
-| 🔍 Model Browser | Enter API key → browse & search all available models from your provider |
-| 🔁 Smart Fallback | If your model is down, auto-tries free alternatives with live status |
-| ⚡ Real-time | SSE streaming with live progress bar |
-| 🛡️ ATS-Safe | LaTeX output scores higher than HTML/CSS PDFs |
+Indom is intentionally conservative.
+
+It does **not** rewrite your entire career.
+
+Instead it focuses on improving what recruiters actually search for.
+
+✅ Skills
+
+✅ Keywords
+
+✅ Professional Summary
+
+✅ Technologies
+
+✅ ATS formatting
+
+It **never** modifies:
+
+❌ Projects
+
+❌ Employment history
+
+❌ Company names
+
+❌ Dates
+
+❌ Personal information
+
+Every generated skill is clearly marked.
+
+You always know exactly what changed.
 
 ---
 
-## 🛠️ Installation — Step by Step
+# Job searching is hard enough.
 
-> Follow these steps **in order**. All three platforms covered — Windows, macOS, Linux.
+Resume tailoring shouldn't be.
+
+Instead of spending 20–30 minutes prompting an AI for every application...
+
+Upload.
+
+Paste.
+
+Generate.
+
+Apply.
+
+Repeat.
 
 ---
 
-### Step 1 — Install Node.js
+# Quick Start
 
-Node.js is required to run the frontend.
-
-**👉 All platforms:** Download LTS from **https://nodejs.org**
-
-After installing, verify in terminal:
 ```bash
-node --version   # should show v18 or higher
-npm --version    # should show a version number
+git clone https://github.com/yugdabgar21/Indom.git
+cd Indom
+npm install
+```
+
+Open **Terminal 1:**
+```bash
+cd apps/backend
+uv sync
+uv run python -m uvicorn app.main:app --reload --port 8000
+```
+Open **Terminal 2:**
+```bash
+cd apps/frontend
+npm run dev
+```
+
+Open:
+
+```
+http://localhost:3000
+```
+
+Upload your Master CV.
+
+Paste a Job Description.
+
+Click **Commence Faking**.
+
+Start applying.
+
+---
+
+> ⭐ If Indom helps you send applications faster,
+>
+> leave a GitHub Star.
+>
+> It helps more students and developers discover the project.
+
+---
+
+```
+Built for applications, not conversations.
+```
+---
+
+# Installation
+
+Job searching is hard enough.
+
+Setting up Indom shouldn't be.
+
+Follow these steps once, then tailor unlimited resumes locally.
+
+---
+
+# System Requirements
+
+| Requirement | Version |
+|-------------|----------|
+| Python | 3.10+ |
+| Node.js | 18+ (LTS Recommended) |
+| npm | Latest |
+| uv | Latest |
+| LaTeX | MiKTeX / MacTeX / TeX Live |
+| Docker | Optional (SearXNG) |
+
+Supported Platforms
+
+- ✅ Windows
+- ✅ macOS
+- ✅ Linux
+
+---
+
+# 1. Install Node.js
+
+The frontend runs on Next.js.
+
+Download the latest LTS release.
+
+https://nodejs.org
+
+Verify installation:
+
+```bash
+node --version
+npm --version
 ```
 
 ---
 
-### Step 2 — Install uv (Python package manager)
+# 2. Install uv
 
-uv manages all Python dependencies. No need to install Python separately — uv handles it.
+Indom uses **uv** to manage Python dependencies.
 
-**🪟 Windows (PowerShell):**
+## Windows
+
 ```powershell
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-**🍎 macOS:**
+## macOS
+
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-**🐧 Linux:**
+## Linux
+
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-After installing, **open a new terminal** then verify:
+Verify:
+
 ```bash
 uv --version
 ```
 
-> **Tip for Windows:** If `uv` still not found after install, restart your terminal or use PowerShell instead of CMD.
+> If `uv` isn't found, restart your terminal.
 
 ---
 
-### Step 3 — Install Python via uv
+# 3. Install Python
 
 ```bash
 uv python install 3.13
 ```
 
 Verify:
+
 ```bash
 uv python list
 ```
 
 ---
 
-### Step 4 — Install MiKTeX or TeX Live (LaTeX compiler)
+# 4. Install LaTeX
 
-Indom compiles LaTeX to PDF using `pdflatex`. You need one of these installed.
+Indom generates real ATS-friendly PDFs using LaTeX.
 
-**🪟 Windows — MiKTeX (recommended):**
+Choose one compiler.
 
-Download from 👉 **https://miktex.org/download** → Windows installer
+## Windows
 
-After installing:
-1. Open **MiKTeX Console** from Start menu
-2. Click **"Check for updates"** → install all
-3. Go to **Settings → General**
-4. Enable **"Always install missing packages on-the-fly"** ✅
-5. Restart MiKTeX Console
+Install **MiKTeX**
 
-**🍎 macOS — MacTeX:**
+https://miktex.org/download
+
+After installation:
+
+- Update packages
+- Enable automatic package installation
+- Restart MiKTeX
+
+---
+
+## macOS
+
 ```bash
 brew install --cask mactex
 ```
-Or download from 👉 **https://www.tug.org/mactex/**
 
-**🐧 Linux — TeX Live:**
+or download from
+
+https://www.tug.org/mactex/
+
+---
+
+## Linux
+
+Ubuntu / Debian
+
 ```bash
-# Ubuntu/Debian
 sudo apt-get install texlive-latex-base texlive-latex-extra texlive-fonts-recommended
+```
 
-# Fedora/RHEL
+Fedora
+
+```bash
 sudo dnf install texlive-latex texlive-collection-latexextra
+```
 
-# Arch
+Arch
+
+```bash
 sudo pacman -S texlive-most
 ```
 
-Verify on all platforms:
+Verify:
+
 ```bash
 pdflatex --version
 ```
 
 ---
 
-### Step 5 — Install Docker (for SearXNG — optional but recommended)
+# 5. Docker (Optional)
 
-SearXNG runs in Docker and provides real verified YouTube and course links for your learning roadmap.
+Docker enables **SearXNG** integration.
 
-**🪟 Windows & 🍎 macOS:**
+SearXNG provides verified learning resources for your roadmap.
 
-Download Docker Desktop from 👉 **https://www.docker.com/products/docker-desktop**
+Without Docker,
 
-**🐧 Linux (Ubuntu/Debian):**
-```bash
-sudo apt-get update
-sudo apt-get install docker.io
-sudo systemctl start docker
-sudo systemctl enable docker
-sudo usermod -aG docker $USER
-# Log out and back in after this
-```
+Indom still works normally.
+
+Only the verified resource links are unavailable.
+
+Download Docker Desktop
+
+https://www.docker.com/products/docker-desktop
 
 Verify:
+
 ```bash
 docker --version
 ```
-
-> **Without Docker:** Indom still works fully — the learning roadmap just won't have verified links.
-
----
-
-### Step 6 — Get an AI API Key
-
-Indom uses an AI model to analyze your CV. Pick any provider:
-
-| Provider | Free Tier | Best For | Link |
-|----------|-----------|----------|------|
-| **OpenRouter** ⭐ | Yes — free models available | Beginners, easiest setup | https://openrouter.ai |
-| **OpenCode Zen** ⭐ | Yes — free models available | Free DeepSeek, Mimo models | https://opencode.ai |
-| **Ollama** | 100% free — fully local | Maximum privacy | https://ollama.ai |
-| OpenAI | Paid | GPT-4o quality | https://platform.openai.com |
-| Anthropic | Paid | Claude quality | https://console.anthropic.com |
-| Google Gemini | Free tier | Fast responses | https://aistudio.google.com |
-
-> **Recommended for beginners:** Sign up at OpenRouter → generate a free API key → use model `openai/gpt-4o-mini` for best results.
-
-> **Free alternative:** Sign up at OpenCode Zen → get a free API key → use model `deepseek-v4-flash-free` for zero-cost inference.
-
-> **For maximum privacy:** Install Ollama locally and run `ollama pull qwen2.5:7b` — no API key needed, fully offline.
-
----
-
-## 🚀 Quick Start
-
-Once all prerequisites are installed:
-
-### 1. Clone the repo
-
-```bash
-git clone https://github.com/yugdabgar21/Indom.git
-cd Indom
-```
-
-### 2. Start SearXNG (optional)
+Start SearXNG (optional)
 
 ```bash
 docker run -d -p 8080:8080 searxng/searxng
 ```
 
-### 3. Run the Backend
+---
 
-Open **Terminal 1:**
+# 6. Choose an AI Provider
 
-```bash
-cd apps/backend
-uv sync
-uv run python -m uvicorn app.main:app --reload --port 8000
-```
+Indom works with multiple providers.
 
-### 4. Run the Frontend
+Choose whichever fits your workflow.
 
-Open **Terminal 2:**
+| Provider | Free | Local | Recommended |
+|-----------|------|-------|-------------|
+| OpenRouter | ✅ | ❌ | ⭐ Best for most users |
+| OpenCode Zen | ✅ | ❌ | ⭐ Free models |
+| Ollama | ✅ | ✅ | ⭐ Full privacy |
+| OpenAI | ❌ | ❌ | GPT models |
+| Anthropic | ❌ | ❌ | Claude models |
+| Gemini | ✅ | ❌ | Fast responses |
 
-```bash
-cd apps/frontend
-npm install
-npm run dev
-```
+You are never locked into one provider.
 
-### 5. Open Indom
-
-Visit **http://localhost:3000** in your browser
-
-Click the ⚙️ **Settings** icon → enter your API key and model name → Save
-
-Upload your CV → Paste a job description → Hit **Commence Faking** 🔥
+Switch providers anytime.
 
 ---
 
-## ⚙️ Configuration
+# Browser Settings
 
-All config in `config.yaml` at root. Edit it to match your setup:
+No more editing `.env`.
+
+Open **Settings** inside Indom.
+
+Paste your API key.
+
+Select a provider.
+
+Choose a model.
+
+Save.
+
+You're done.
+
+---
+
+# Smart Model Browser
+
+Finding model names shouldn't require reading documentation.
+
+Indom automatically:
+
+- Fetches every available model
+- Lets you search instantly
+- Shows provider-specific models
+- Removes manual configuration
+
+---
+
+# Smart Fallback
+
+Sometimes providers fail.
+
+Sometimes free models disappear.
+
+Indom automatically retries using another compatible model whenever possible.
+
+No restarting.
+
+No configuration changes.
+
+No lost work.
+
+---
+
+# Configuration
+
+Everything can be configured inside the application.
+
+If you prefer files, edit:
+
+```text
+config.yaml
+```
+
+Example:
 
 ```yaml
 model:
-  type: openrouter        # openrouter | ollama | openai | gemini | anthropic | opencode-zen | deepseek
-  model_name: google/gemma-4-31b-it:free  # or any model from your provider
+  type: openrouter
+  model_name: google/gemma-4-31b-it:free
   endpoint: https://openrouter.ai/api/v1
 
 searxng:
-  url: http://localhost:8080   # SearXNG Docker instance
+  url: http://localhost:8080
 
 template:
-  default: templates/classic.tex  # classic | modern (coming soon)
+  default: templates/classic.tex
 ```
-
-> **Tip:** You can also configure everything from the ⚙️ **Settings UI** inside the app — no manual file editing needed. Enter your API key and the app will auto-fetch all available models from your provider.
 
 ---
 
-## 📁 Project Structure
+# Project Structure
 
-```
+```text
 indom/
+│
 ├── apps/
-│   ├── frontend/           # Next.js 16 + React + TypeScript + Tailwind
-│   │   └── src/
-│   │       ├── app/        # Pages and routes
-│   │       └── components/ # UI components
-│   └── backend/            # FastAPI + Python + LiteLLM
-│       └── app/
-│           ├── routes/     # API endpoints
-│           └── services/   # CV parser, AI engine, LaTeX builder, SearXNG
-├── searxng/                # SearXNG Docker config
-├── templates/              # LaTeX CV templates
-├── config.yaml             # Model & SearXNG configuration
+│   ├── frontend/
+│   └── backend/
+│
+├── templates/
+│
+├── searxng/
+│
+├── config.yaml
+│
 ├── docker-compose.yml
-└── .env.example            # Copy to .env and add API keys
+│
+└── .env.example
 ```
 
 ---
 
-## 🆚 Why Indom?
+# Tech Stack
 
-| Feature | **Indom** | Resume Matcher | Resume.io | Kickresume |
-|---------|-----------|---------------|-----------|------------|
-| Free forever | ✅ | ✅ | ❌ | ❌ |
-| Smart faking | ✅ | ❌ | ❌ | ❌ |
-| Faking warnings | ✅ | ❌ | ❌ | ❌ |
-| Learning roadmap | ✅ | ❌ | ❌ | ❌ |
-| LaTeX output | ✅ | ❌ | ❌ | ❌ |
-| Fully local | ✅ | ❌ | ❌ | ❌ |
-| Projects untouched | ✅ | ❌ | ❌ | ❌ |
-| No account needed | ✅ | ✅ | ❌ | ❌ |
+Frontend
+
+- Next.js 16
+- React
+- TypeScript
+- Tailwind CSS
+
+Backend
+
+- FastAPI
+- Python
+- LiteLLM
+- uv
+
+AI
+
+- OpenRouter
+- Ollama
+- OpenAI
+- Anthropic
+- Gemini
+- OpenCode Zen
+
+Search
+
+- SearXNG
+
+Document Generation
+
+- LaTeX
+- pdfLaTeX
 
 ---
 
-## 🗺️ Roadmap
+# Built Around Transparency
 
-- [x] CV upload and parsing
-- [x] AI tailoring with smart faking
-- [x] LaTeX PDF generation and compilation
-- [x] Real-time SSE progress streaming
-- [x] Faking warning panel
-- [x] Match score before and after
-- [x] 5-day learning roadmap via SearXNG
-- [x] Settings UI for API key and model config
-- [x] Model browsing — search & select from available models
-- [x] OpenCode Zen integration — free inference provider
-- [x] Smart fallback — auto-retry with free models when primary fails
-- [x] Multi-provider support — OpenRouter, OpenAI, Anthropic, Gemini, OpenCode Zen, Ollama, DeepSeek
-- [ ] Cover letter generation
-- [ ] OCR support for image-based CVs
-- [ ] More LaTeX templates
-- [ ] Setup wizard for non-developers
-- [ ] Docker one-command setup
+AI shouldn't silently rewrite your resume.
+
+Indom shows:
+
+- Every added keyword
+- Every suggested skill
+- Match score changes
+- Resume improvements
+- Learning roadmap
+
+Nothing hidden.
+
+Nothing locked behind prompts.
+
+Everything explained.
+---
+
+# Why LaTeX?
+
+Most online resume builders export HTML-based PDFs.
+
+They look good.
+
+Until an ATS parses them.
+
+Indom generates resumes using **LaTeX**, the same document system used in academia, research, and engineering.
+
+Benefits:
+
+- ✅ Better ATS compatibility
+- ✅ Consistent formatting
+- ✅ Professional typography
+- ✅ Cleaner PDFs
+- ✅ Version controllable
+- ✅ Fully customizable templates
 
 ---
 
-## 🤝 Contributing
+# Why Local?
 
-Indom is built by freshers for freshers. Every contribution matters.
+Your resume contains personal information.
+
+Your work history.
+
+Your education.
+
+Your contact details.
+
+That data shouldn't have to live on someone else's server.
+
+Indom is designed to run locally.
+
+Your files stay on your machine.
+
+You decide which AI provider to use.
+
+You decide what leaves your computer.
+
+Privacy isn't a premium feature.
+
+It should be the default.
+
+---
+
+# Compare Indom
+
+| Feature | **Indom** | ChatGPT | Resume.io | Kickresume |
+|----------|-----------|----------|------------|-------------|
+| Open Source | ✅ | ❌ | ❌ | ❌ |
+| Free Forever | ✅ | ❌ | ❌ | ❌ |
+| Local First | ✅ | ❌ | ❌ | ❌ |
+| ATS-ready PDF | ✅ | ⚠️ Manual | ❌ | ❌ |
+| Resume Match Score | ✅ | ❌ | ❌ | ❌ |
+| Transparent AI Changes | ✅ | ❌ | ❌ | ❌ |
+| Learning Roadmap | ✅ | ❌ | ❌ | ❌ |
+| Multi AI Providers | ✅ | ❌ | ❌ | ❌ |
+| Smart Model Fallback | ✅ | ❌ | ❌ | ❌ |
+| No Account Required | ✅ | ❌ | ❌ | ❌ |
+
+---
+
+# Frequently Asked Questions
+
+## Does Indom fake my experience?
+
+No.
+
+Indom does not invent companies, projects, employment history or dates.
+
+It tailors your resume by improving keywords, skills and summaries based on your experience level.
+
+Every AI-generated addition is clearly shown before you export.
+
+---
+
+## Does my resume leave my computer?
+
+Not unless you choose a cloud AI provider.
+
+If you use Ollama, everything runs locally.
+
+---
+
+## Can I use OpenAI?
+
+Yes.
+
+You can also use:
+
+- OpenRouter
+- Ollama
+- Anthropic
+- Gemini
+- OpenCode Zen
+
+Switch providers whenever you want.
+
+---
+
+## Is Docker required?
+
+No.
+
+Docker is only needed for SearXNG.
+
+Without it, resume generation still works normally.
+
+---
+
+## Can I use my own LaTeX template?
+
+Yes.
+
+Templates are stored inside:
+
+```text
+templates/
+```
+
+You can modify or create your own.
+
+---
+
+## Is this beginner friendly?
+
+Yes.
+
+The Settings page removes almost all manual configuration.
+
+No `.env` editing is required for normal usage.
+
+---
+
+# Roadmap
+
+## Completed
+
+- [x] Resume Parsing
+- [x] ATS Resume Tailoring
+- [x] Resume Match Analysis
+- [x] Transparent AI Changes
+- [x] ATS-ready LaTeX Generation
+- [x] 5-Day Learning Roadmap
+- [x] Multi Provider Support
+- [x] Model Browser
+- [x] Smart Fallback
+- [x] Browser Settings
+- [x] Live Progress
+- [x] Local First
+
+## Coming Next
+
+- [ ] **Online Coming Soon**
+- [ ] Cover Letter Generator
+- [ ] Multiple Resume Templates
+- [ ] Portfolio Generator
+- [ ] LinkedIn Profile Optimization
+- [ ] OCR Support
+- [ ] One-Click Installer
+- [ ] Docker One Command Setup
+- [ ] Plugin System
+- [ ] Community Templates
+
+---
+
+# Contributing
+
+Indom exists because applying for jobs shouldn't be harder than building projects.
+
+Whether you're fixing a typo or shipping a major feature—
+
+every contribution helps someone send their next application faster.
 
 ```bash
-# Fork the repo on GitHub, then:
 git clone https://github.com/YOUR_USERNAME/Indom.git
-cd Indom
-git checkout -b feature/your-feature-name
-# make your changes
-git commit -m "feat: your feature"
-git push origin feature/your-feature-name
-# open a Pull Request on GitHub
+
+git checkout -b feature/amazing-feature
+
+git commit -m "feat: add amazing feature"
+
+git push origin feature/amazing-feature
 ```
 
-**Good first issues are labeled** `good first issue` in the Issues tab.
-
-We need help with:
-- 🎨 New LaTeX CV templates
-- 🤖 Better AI prompts
-- 💅 UI/UX improvements
-- 🔍 SearXNG search query improvements
-- 📖 Documentation and translations
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for full guidelines.
+Then open a Pull Request.
 
 ---
 
-## ❓ Troubleshooting
+## Good First Contributions
 
-| Problem | Fix |
-|---------|-----|
-| `article.cls not found` (Windows) | Open MiKTeX Console → Check for updates → Enable auto-install packages on-the-fly |
-| `article.cls not found` (Linux) | Run `sudo apt-get install texlive-latex-extra` |
-| `uv run uvicorn` fails on Windows | Use `uv run python -m uvicorn app.main:app --reload --port 8000` |
-| SearXNG links not showing | Make sure Docker is running and SearXNG container is started |
-| OpenRouter 401 error | Check API key in Settings — must start with `sk-or-v1-` |
-| `uv: command not found` | Open a new terminal after installing uv |
-| pdflatex not found on Mac | Run `sudo tlmgr update --self` after MacTeX install |
+- 🎨 Resume Templates
+- 🤖 Prompt Improvements
+- 🌍 Translations
+- 📖 Documentation
+- 🐛 Bug Fixes
+- 💅 UI Improvements
+- ⚡ Performance
+- 🧪 Testing
 
 ---
 
-## 📄 License
+# Troubleshooting
 
-Apache License 2.0 — Open source only.
+| Problem | Solution |
+|----------|----------|
+| `uv` not found | Restart your terminal after installation. |
+| `pdflatex` missing | Install MiKTeX, MacTeX or TeX Live. |
+| OpenRouter 401 | Verify your API key starts with `sk-or-v1-`. |
+| Resume generation fails | Check provider status or switch models. |
+| SearXNG unavailable | Docker isn't running. Resume generation still works. |
+| MiKTeX missing packages | Enable automatic package installation. |
 
-You can use, modify, and distribute freely.
-You **cannot** take this and sell it as a paid product.
+---
+
+# License
+
+Licensed under the Apache License 2.0.
+
+Use it.
+
+Modify it.
+
+Fork it.
+
+Improve it.
+
+Help someone else get hired.
+
+---
+
+# Support the Project
+
+If Indom saved you time...
+
+If it helped you send even one more application...
+
+If you believe job seekers deserve better tools...
+
+## ⭐ Star this repository.
+
+It takes one click.
+
+It helps more people discover Indom.
+
+Open source projects grow because of communities not marketing budgets.
 
 ---
 
 <div align="center">
 
-**// the game is rigged. // we're rewriting it.**
+# INDOM.
 
-**indom. © 2026**
+### Built for applications, not conversations.
 
-[Instagram @getindom](https://instagram.com/getindom) · [Issues](https://github.com/yugdabgar21/Indom/issues) · [Apache 2.0](LICENSE)
+**The question isn't "Can AI write a resume?"**
+
+**It's "How fast can you send the next application?"**
+
+⭐ Star the repository
+
+🍴 Fork it
+
+🐛 Report bugs
+
+💡 Suggest features
+
+🤝 Contribute
+
+---
+
+**Job searching is hard enough.**
+
+**Resume tailoring shouldn't be.**
 
 </div>
